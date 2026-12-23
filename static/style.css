@@ -1,0 +1,31 @@
+:root{--bg:#0f172a;--kartu:#1e293b;--teks:#e2e8f0;--redup:#94a3b8;--aksen:#22d3ee;--pilih:#f59e0b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at top,#1e3a5f,var(--bg) 55%) fixed;color:var(--teks);min-height:100vh;padding:24px;line-height:1.5}
+header{text-align:center;margin-bottom:24px}
+h1{font-size:2.4rem}h1 span{color:var(--aksen)}
+header p,small,.info{color:var(--redup)}
+main{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;max-width:1100px;margin:auto;align-items:start}
+.card{background:var(--kartu);border:1px solid #334155;border-radius:16px;padding:20px;box-shadow:0 8px 24px #0005}
+label{display:block;margin:14px 0 6px;font-size:.9rem}
+input[type=number]{width:100%;padding:10px;border-radius:10px;border:1px solid #475569;background:var(--bg);color:var(--teks);font-size:1rem}
+input[type=range]{width:100%;margin-top:8px;accent-color:var(--aksen)}
+button{cursor:pointer;border:0;border-radius:10px;padding:11px 18px;font-weight:700;background:var(--aksen);color:#082f49}
+button:disabled{opacity:.5;cursor:wait}
+form button{width:100%;margin-top:16px}
+#error{color:#fca5a5;font-size:.9rem;margin-top:10px}
+.ringkas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.ringkas b{display:block;font-size:1.6rem;color:var(--aksen);overflow-wrap:anywhere}
+nav{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tab{background:var(--kartu);color:var(--teks)}.tab.aktif{background:var(--aksen);color:#082f49}
+.panel{display:none}.panel.aktif{display:block}
+.langkah{border-left:3px solid var(--aksen);padding:4px 0 4px 14px;margin-bottom:18px}
+.rumus{font-family:"Cambria Math",Cambria,Georgia,serif;font-size:1.15rem;background:var(--bg);border-radius:10px;padding:12px;margin-top:8px;overflow-x:auto;white-space:nowrap}
+.pecahan{display:inline-block;vertical-align:middle;text-align:center;margin:0 4px}
+.pecahan span{display:block;padding:0 6px}.pecahan span:first-child{border-bottom:1px solid var(--teks)}
+canvas{width:100%;height:280px;display:block;margin-top:12px}
+.cek{margin-top:0}
+#titik{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 12px}
+#titik i{width:14px;height:14px;border-radius:50%;background:#64748b}
+#titik i.ok{background:#4ade80}
+#teksSoal,#jawaban{white-space:pre-wrap;margin:14px 0}
+@media(max-width:760px){body{padding:14px}main{grid-template-columns:1fr}.ringkas{grid-template-columns:1fr}}
